@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMA Al-Baihaqi Bandung - Mencetak Generasi Unggul Berakhlak Mulia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-green: #2d6a4f;
+            --light-green: #52b788;
+            --gold: #d4a574;
+            --light-gold: #f2e9d8;
+            --gray: #f8f9fa;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://picsum.photos/seed/school-activity/1920/1080.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        
+        .bg-primary-green {
+            background-color: var(--primary-green);
+        }
+        
+        .text-primary-green {
+            color: var(--primary-green);
+        }
+        
+        .bg-light-green {
+            background-color: var(--light-green);
+        }
+        
+        .text-light-green {
+            color: var(--light-green);
+        }
+        
+        .bg-gold {
+            background-color: var(--gold);
+        }
+        
+        .text-gold {
+            color: var(--gold);
+        }
+        
+        .bg-light-gold {
+            background-color: var(--light-gold);
+        }
+        
+        .hover-scale {
+            transition: transform 0.3s ease;
+        }
+        
+        .hover-scale:hover {
+            transform: scale(1.05);
+        }
+        
+        .card-shadow {
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .card-shadow-hover {
+            transition: box-shadow 0.3s ease;
+        }
+        
+        .card-shadow-hover:hover {
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .nav-link {
+            position: relative;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 50%;
+            background-color: var(--gold);
+            transition: width 0.3s ease, left 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+            left: 0;
+        }
+        
+        .calendar-day {
+            min-height: 100px;
+        }
+        
+        .testimonial-card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.8s ease-out;
+        }
+        
+        .parallax {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary-green);
+            border-radius: 5px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--light-green);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-4">
+                    <div class="w-16 h-16 bg-primary-green rounded-full flex items-center justify-center">
+                        <span class="text-white font-bold text-xl font-serif">AB</span>
+                    </div>
+                    <div>
+                        <h1 class="text-xl md:text-2xl font-bold text-primary-green font-serif">SMA Al-Baihaqi Bandung</h1>
+                        <p class="text-sm text-gray-600">Mencetak Generasi Unggul Berakhlak Mulia</p>
+                    </div>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex space-x-6">
+                    <a href="#home" class="nav-link text-gray-700 hover:text-primary-green transition">Beranda</a>
+                    <div class="relative group">
+                        <button class="nav-link text-gray-700 hover:text-primary-green transition flex items-center">
+                            Tentang Kami <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                        </button>
+                        <div class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-10">
+                            <a href="Tentang.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-light-gold hover:text-primary-green">Sejarah</a>
+                            <a href="Program.html" class="bl`ock px-4 py-2 text-sm text-gray-700 hover:bg-light-gold hover:text-primary-green">Visi & Misi</a>
+                            <a href="#struktur" class="block px-4 py-2 text-sm text-gray-700 hover:bg-light-gold hover:text-primary-green">Struktur Organisasi</a>
+                        </div>
+                    </div>
+                    <div class="relative group">
+                        <button class="nav-link text-gray-700 hover:text-primary-green transition flex items-center">
+                            Program <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                        </button>
+                        <div class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-10">
+                            <a href="#akademik" class="block px-4 py-2 text-sm text-gray-700 hover:bg-light-gold hover:text-primary-green">Program Akademik</a>
+                            <a href="#unggulan" class="block px-4 py-2 text-sm text-gray-700 hover:bg-light-gold hover:text-primary-green">Program Unggulan</a>
+                            <a href="#ekstrakurikuler" class="block px-4 py-2 text-sm text-gray-700 hover:bg-light-gold hover:text-primary-green">Ekstrakurikuler</a>
+                        </div>
+                    </div>
+                    <a href="#kegiatan" class="nav-link text-gray-700 hover:text-primary-green transition">Kegiatan</a>
+                    <a href="#berita" class="nav-link text-gray-700 hover:text-primary-green transition">Berita</a>
+                    <a href="#pendaftaran" class="nav-link text-gray-700 hover:text-primary-green transition">Pendaftaran</a>
+                    <a href="#kontak" class="nav-link text-gray-700 hover:text-primary-green transition">Kontak</a>
+                </nav>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-gray-700">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <nav id="mobile-menu" class="hidden md:hidden pb-4">
+                <a href="#home" class="block py-2 text-gray-700 hover:text-primary-green transition">Beranda</a>
+                <a href="Tentang.html" class="block py-2 text-gray-700 hover:text-primary-green transition">Tentang Kami</a>
+                <a href="#akademik" class="block py-2 text-gray-700 hover:text-primary-green transition">Program</a>
+                <a href="#kegiatan" class="block py-2 text-gray-700 hover:text-primary-green transition">Kegiatan</a>
+                <a href="#berita" class="block py-2 text-gray-700 hover:text-primary-green transition">Berita</a>
+                <a href="#pendaftaran" class="block py-2 text-gray-700 hover:text-primary-green transition">Pendaftaran</a>
+                <a href="#kontak" class="block py-2 text-gray-700 hover:text-primary-green transition">Kontak</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg h-screen flex items-center justify-center text-white">
+        <div class="container mx-auto px-4 text-center fade-in">
+            <h2 class="text-4xl md:text-6xl font-bold mb-4 font-serif">Mencetak Generasi Unggul Berakhlak Mulia</h2>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">Selamat datang di SMA Al-Baihaqi Bandung, tempat kami menyiapkan generasi berprestasi dengan karakter Islami.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#pendaftaran" class="bg-gold hover:bg-yellow-600 text-white font-bold py-3 px-8 rounded-full transition hover-scale">Daftar Sekarang</a>
+                <a href="#tentang" class="bg-transparent border-2 border-white hover:bg-white hover:text-primary-green font-bold py-3 px-8 rounded-full transition">Pelajari Lebih Lanjut</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Informasi Penting (Above the Fold) -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-light-gold rounded-lg p-6 card-shadow-hover hover-scale">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-primary-green rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user-plus text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary-green">Pendaftaran Online</h3>
+                    </div>
+                    <p class="text-gray-700 mb-4">Pendaftaran siswa baru tahun ajaran 2025/2026 telah dibuka. Segera daftarkan putra-putri Anda!</p>
+                    <a href="#pendaftaran" class="text-primary-green font-semibold hover:underline">Daftar Sekarang <i class="fas fa-arrow-right ml-1"></i></a>
+                </div>
+                
+                <div class="bg-light-gold rounded-lg p-6 card-shadow-hover hover-scale">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-primary-green rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-bullhorn text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary-green">Pengumuman Terbaru</h3>
+                    </div>
+                    <p class="text-gray-700 mb-4">Hasil seleksi beasiswa prestasi akan diumumkan pada tanggal 15 Juni 2025.</p>
+                    <a href="#berita" class="text-primary-green font-semibold hover:underline">Lihat Pengumuman <i class="fas fa-arrow-right ml-1"></i></a>
+                </div>
+                
+                <div class="bg-light-gold rounded-lg p-6 card-shadow-hover hover-scale">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-primary-green rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-calendar-alt text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary-green">Kalender Akademik</h3>
+                    </div>
+                    <p class="text-gray-700 mb-4">Ujian Akhir Semester Genap akan dilaksanakan pada 10-20 Juni 2025.</p>
+                    <a href="#kalender" class="text-primary-green font-semibold hover:underline">Lihat Kalender <i class="fas fa-arrow-right ml-1"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Keunggulan Sekolah -->
+    <section id="unggulan" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary-green mb-4 font-serif">Keunggulan Sekolah</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Kami mendukung setiap siswa meraih cita-cita dengan kurikulum komprehensif, fasilitas lengkap, dan guru berdedikasi tinggi.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg overflow-hidden card-shadow card-shadow-hover">
+                    <img src="https://picsum.photos/seed/program-unggulan/400/250.jpg" alt="Program Unggulan" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="w-12 h-12 bg-light-green rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-star text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary-green mb-3">Program Unggulan</h3>
+                        <p class="text-gray-700 mb-4">Kami menawarkan program Tahfidz Al-Qur'an, kelas bilingual, dan program persiapan masuk PTN favorit dengan pembimbingan intensif.</p>
+                        <a href="#" class="text-primary-green font-semibold hover:underline">Pelajari Lebih Lanjut <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg overflow-hidden card-shadow card-shadow-hover">
+                    <img src="https://picsum.photos/seed/prestasi-siswa/400/250.jpg" alt="Prestasi Siswa" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="w-12 h-12 bg-light-green rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-trophy text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary-green mb-3">Prestasi Siswa</h3>
+                        <p class="text-gray-700 mb-4">Siswa kami meraih berbagai prestasi di tingkat kota, provinsi, dan nasional dalam bidang akademik, olahraga, dan seni.</p>
+                        <a href="#" class="text-primary-green font-semibold hover:underline">Lihat Prestasi <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg overflow-hidden card-shadow card-shadow-hover">
+                    <img src="https://picsum.photos/seed/fasilitas-modern/400/250.jpg" alt="Fasilitas Modern" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="w-12 h-12 bg-light-green rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-building text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary-green mb-3">Fasilitas Modern</h3>
+                        <p class="text-gray-700 mb-4">Laboratorium lengkap, perpustakaan digital, ruang multimedia, masjid, dan fasilitas olahraga yang memadai untuk mendukung pembelajaran.</p>
+                        <a href="#" class="text-primary-green font-semibold hover:underline">Jelajahi Fasilitas <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Akademik -->
+    <section id="akademik" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary-green mb-4 font-serif">Program Akademik</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Kurikulum kami dirancang untuk mengembangkan potensi akademik, karakter, dan keterampilan siswa.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="flex flex-col md:flex-row items-start gap-6">
+                    <div class="w-16 h-16 bg-light-gold rounded-full flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-book text-primary-green text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-primary-green mb-3">Kurikulum Komprehensif</h3>
+                        <p class="text-gray-700">Mengimplementasikan Kurikulum Merdeka dengan pendekatan pembelajaran berbasis proyek dan pengembangan karakter. Fokus pada pembelajaran mendalam untuk mata pelajaran inti (Matematika, Bahasa Indonesia, Bahasa Inggris, IPA, IPS) serta pengembangan soft skills.</p>
+                    </div>
+                </div>
+                
+                <div class="flex flex-col md:flex-row items-start gap-6">
+                    <div class="w-16 h-16 bg-light-gold rounded-full flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-user-graduate text-primary-green text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-primary-green mb-3">Tenaga Pengajar Berkualitas</h3>
+                        <p class="text-gray-700">Guru-guru kami adalah profesional berpengalaman dengan sertifikasi pendidik, komitmen tinggi terhadap pengembangan siswa, dan terus mengikuti pelatihan untuk meningkatkan kompetensi mengajar sesuai perkembangan pendidikan modern.</p>
+                    </div>
+                </div>
+                
+                <div class="flex flex-col md:flex-row items-start gap-6">
+                    <div class="w-16 h-16 bg-light-gold rounded-full flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-quran text-primary-green text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-primary-green mb-3">Program Tahfidz Al-Qur'an</h3>
+                        <p class="text-gray-700">Program unggulan untuk menghafal Al-Qur'an dengan target minimal 5 juz saat lulus, didukung oleh guru tahfidz berpengalaman, metode pembelajaran yang efektif, dan evaluasi berkala untuk memantau perkembangan hafalan siswa.</p>
+                    </div>
+                </div>
+                
+                <div class="flex flex-col md:flex-row items-start gap-6">
+                    <div class="w-16 h-16 bg-light-gold rounded-full flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-language text-primary-green text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-primary-green mb-3">Kelas Bilingual</h3>
+                        <p class="text-gray-700">Program kelas dengan penggunaan Bahasa Inggris untuk beberapa mata pelajaran (Science, Mathematics) untuk mempersiapkan siswa menghadapi tantangan global dengan kemampuan berkomunikasi dalam bahasa internasional.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kegiatan Siswa & Kalender -->
+    <section id="kalender" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary-green mb-4 font-serif">Kegiatan & Kalender Akademik</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Berbagai kegiatan akademik dan non-akademik untuk mengembangkan potensi siswa secara holistik.</p>
+            </div>
+            
+            <div class="flex flex-wrap justify-center gap-4 mb-8">
+                <button class="filter-btn bg-primary-green text-white px-6 py-2 rounded-full" data-filter="all">Semua</button>
+                <button class="filter-btn bg-gray-200 text-gray-700 px-6 py-2 rounded-full hover:bg-primary-green hover:text-white transition" data-filter="akademik">Akademik</button>
+                <button class="filter-btn bg-gray-200 text-gray-700 px-6 py-2 rounded-full hover:bg-primary-green hover:text-white transition" data-filter="ekstrakurikuler">Ekstrakurikuler</button>
+                <button class="filter-btn bg-gray-200 text-gray-700 px-6 py-2 rounded-full hover:bg-primary-green hover:text-white transition" data-filter="komunitas">Komunitas</button>
+            </div>
+            
+            <div class="bg-white rounded-lg p-6 card-shadow">
+                <div class="grid grid-cols-7 gap-2 mb-4">
+                    <div class="text-center font-bold text-primary-green">Sen</div>
+                    <div class="text-center font-bold text-primary-green">Sel</div>
+                    <div class="text-center font-bold text-primary-green">Rab</div>
+                    <div class="text-center font-bold text-primary-green">Kam</div>
+                    <div class="text-center font-bold text-primary-green">Jum</div>
+                    <div class="text-center font-bold text-primary-green">Sab</div>
+                    <div class="text-center font-bold text-primary-green">Min</div>
+                </div>
+                
+                <div class="grid grid-cols-7 gap-2">
+                    <!-- Minggu pertama -->
+                    <div class="calendar-day border border-gray-200 p-2 text-gray-400">29</div>
+                    <div class="calendar-day border border-gray-200 p-2 text-gray-400">30</div>
+                    <div class="calendar-day border border-gray-200 p-2 text-gray-400">31</div>
+                    <div class="calendar-day border border-gray-200 p-2">1</div>
+                    <div class="calendar-day border border-gray-200 p-2">2</div>
+                    <div class="calendar-day border border-gray-200 p-2">3</div>
+                    <div class="calendar-day border border-gray-200 p-2">4</div>
+                    
+                    <!-- Minggu kedua -->
+                    <div class="calendar-day border border-gray-200 p-2">5</div>
+                    <div class="calendar-day border border-gray-200 p-2">6</div>
+                    <div class="calendar-day border border-gray-200 p-2 bg-light-gold">
+                        <div class="font-bold">7</div>
+                        <div class="text-xs mt-1">Ujian Praktik</div>
+                    </div>
+                    <div class="calendar-day border border-gray-200 p-2 bg-light-gold">
+                        <div class="font-bold">8</div>
+                        <div class="text-xs mt-1">Ujian Praktik</div>
+                    </div>
+                    <div class="calendar-day border border-gray-200 p-2">9</div>
+                    <div class="calendar-day border border-gray-200 p-2">10</div>
+                    <div class="calendar-day border border-gray-200 p-2">11</div>
+                    
+                    <!-- Minggu ketiga -->
+                    <div class="calendar-day border border-gray-200 p-2">12</div>
+                    <div class="calendar-day border border-gray-200 p-2">13</div>
+                    <div class="calendar-day border border-gray-200 p-2 bg-light-gold">
+                        <div class="font-bold">14</div>
+                        <div class="text-xs mt-1">Ujian Teori</div>
+                    </div>
+                    <div class="calendar-day border border-gray-200 p-2 bg-light-gold">
+                        <div class="font-bold">15</div>
+                        <div class="text-xs mt-1">Ujian Teori</div>
+                    </div>
+                    <div class="calendar-day border border-gray-200 p-2 bg-light-gold">
+                        <div class="font-bold">16</div>
+                        <div class="text-xs mt-1">Ujian Teori</div>
+                    </div>
+                    <div class="calendar-day border border-gray-200 p-2">17</div>
+                    <div class="calendar-day border border-gray-200 p-2">18</div>
+                    
+                    <!-- Minggu keempat -->
+                    <div class="calendar-day border border-gray-200 p-2">19</div>
+                    <div class="calendar-day border border-gray-200 p-2">20</div>
+                    <div class="calendar-day border border-gray-200 p-2 bg-light-gold">
+                        <div class="font-bold">21</div>
+                        <div class="text-xs mt-1">Pramuka</div>
+                    </div>
+                    <div class="calendar-day border border-gray-200 p-2">22</div>
+                    <div class="calendar-day border border-gray-200 p-2">23</div>
+                    <div class="calendar-day border border-gray-200 p-2">24</div>
+                    <div class="calendar-day border border-gray-200 p-2">25</div>
+                    
+                    <!-- Minggu kelima -->
+                    <div class="calendar-day border border-gray-200 p-2">26</div>
+                    <div class="calendar-day border border-gray-200 p-2">27</div>
+                    <div class="calendar-day border border-gray-200 p-2">28</div>
+                    <div class="calendar-day border border-gray-200 p-2">29</div>
+                    <div class="calendar-day border border-gray-200 p-2">30</div>
+                    <div class="calendar-day border border-gray-200 p-2 text-gray-400">1</div>
+                    <div class="calendar-day border border-gray-200 p-2 text-gray-400">2</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Berita & Pengumuman -->
+    <section id="berita" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary-green mb-4 font-serif">Berita & Pengumuman</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Informasi terkini seputar kegiatan, prestasi, dan pengumuman penting SMA Al-Baihaqi Bandung.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <article class="bg-white rounded-lg overflow-hidden card-shadow card-shadow-hover">
+                    <img src="https://picsum.photos/seed/berita-1/400/250.jpg" alt="Berita 1" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-light-green text-white text-xs px-2 py-1 rounded-full">Prestasi</span>
+                            <span class="text-gray-500 text-sm ml-3">15 Mei 2025</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary-green mb-3">Tim Olimpiade Matematika Raih Medali Emas</h3>
+                        <p class="text-gray-700 mb-4">Siswa SMA Al-Baihaqi berhasil meraih medali emas dalam kompetisi Olimpiade Matematika tingkat provinsi yang diadakan di Bandung.</p>
+                        <a href="#" class="text-primary-green font-semibold hover:underline">Baca Selengkapnya <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </article>
+                
+                <article class="bg-white rounded-lg overflow-hidden card-shadow card-shadow-hover">
+                    <img src="https://picsum.photos/seed/berita-2/400/250.jpg" alt="Berita 2" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-light-green text-white text-xs px-2 py-1 rounded-full">Pengumuman</span>
+                            <span class="text-gray-500 text-sm ml-3">10 Mei 2025</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary-green mb-3">Pendaftaran Siswa Baru T.A 2025/2026 Dibuka</h3>
+                        <p class="text-gray-700 mb-4">Pendaftaran siswa baru untuk tahun ajaran 2025/2026 telah dibuka. Informasi lengkap mengenai syarat, jadwal, dan prosedur pendaftaran.</p>
+                        <a href="#" class="text-primary-green font-semibold hover:underline">Baca Selengkapnya <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </article>
+                
+                <article class="bg-white rounded-lg overflow-hidden card-shadow card-shadow-hover">
+                    <img src="https://picsum.photos/seed/berita-3/400/250.jpg" alt="Berita 3" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-light-green text-white text-xs px-2 py-1 rounded-full">Kegiatan</span>
+                            <span class="text-gray-500 text-sm ml-3">5 Mei 2025</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary-green mb-3">Peringatan Nuzulul Qur'an 1446 H</h3>
+                        <p class="text-gray-700 mb-4">SMA Al-Baihaqi mengadakan serangkaian kegiatan untuk memperingati Nuzulul Qur'an dengan tema "Meneladani Al-Qur'an di Era Digital".</p>
+                        <a href="#" class="text-primary-green font-semibold hover:underline">Baca Selengkapnya <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="text-center mt-10">
+                <a href="#" class="bg-primary-green hover:bg-light-green text-white font-bold py-3 px-8 rounded-full transition">Lihat Semua Berita</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri Foto & Video -->
+    <section id="galeri" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary-green mb-4 font-serif">Galeri</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Dokumentasi kegiatan dan fasilitas SMA Al-Baihaqi Bandung.</p>
+            </div>
+            
+            <div class="flex flex-wrap justify-center gap-4 mb-8">
+                <button class="gallery-filter-btn bg-primary-green text-white px-6 py-2 rounded-full" data-filter="all">Semua</button>
+                <button class="gallery-filter-btn bg-gray-200 text-gray-700 px-6 py-2 rounded-full hover:bg-primary-green hover:text-white transition" data-filter="foto">Foto</button>
+                <button class="gallery-filter-btn bg-gray-200 text-gray-700 px-6 py-2 rounded-full hover:bg-primary-green hover:text-white transition" data-filter="video">Video</button>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4" id="gallery-container">
+                <div class="gallery-item foto relative overflow-hidden rounded-lg hover-scale cursor-pointer">
+                    <img src="https://picsum.photos/seed/galeri-1/400/300.jpg" alt="Galeri 1" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 hover:bg-opacity-50 transition flex items-center justify-center">
+                        <i class="fas fa-search-plus text-white text-2xl opacity-0 hover:opacity-100 transition"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item foto relative overflow-hidden rounded-lg hover-scale cursor-pointer">
+                    <img src="https://picsum.photos/seed/galeri-2/400/300.jpg" alt="Galeri 2" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 hover:bg-opacity-50 transition flex items-center justify-center">
+                        <i class="fas fa-search-plus text-white text-2xl opacity-0 hover:opacity-100 transition"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item video relative overflow-hidden rounded-lg hover-scale cursor-pointer">
+                    <img src="https://picsum.photos/seed/video-1/400/300.jpg" alt="Video 1" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-30 flex items-center justify-center">
+                        <div class="w-16 h-16 bg-white bg-opacity-80 rounded-full flex items-center justify-center">
+                            <i class="fas fa-play text-primary-green text-xl ml-1"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item foto relative overflow-hidden rounded-lg hover-scale cursor-pointer">
+                    <img src="https://picsum.photos/seed/galeri-3/400/300.jpg" alt="Galeri 3" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 hover:bg-opacity-50 transition flex items-center justify-center">
+                        <i class="fas fa-search-plus text-white text-2xl opacity-0 hover:opacity-100 transition"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item foto relative overflow-hidden rounded-lg hover-scale cursor-pointer">
+                    <img src="https://picsum.photos/seed/galeri-4/400/300.jpg" alt="Galeri 4" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 hover:bg-opacity-50 transition flex items-center justify-center">
+                        <i class="fas fa-search-plus text-white text-2xl opacity-0 hover:opacity-100 transition"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item video relative overflow-hidden rounded-lg hover-scale cursor-pointer">
+                    <img src="https://picsum.photos/seed/video-2/400/300.jpg" alt="Video 2" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-30 flex items-center justify-center">
+                        <div class="w-16 h-16 bg-white bg-opacity-80 rounded-full flex items-center justify-center">
+                            <i class="fas fa-play text-primary-green text-xl ml-1"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item foto relative overflow-hidden rounded-lg hover-scale cursor-pointer">
+                    <img src="https://picsum.photos/seed/galeri-5/400/300.jpg" alt="Galeri 5" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 hover:bg-opacity-50 transition flex items-center justify-center">
+                        <i class="fas fa-search-plus text-white text-2xl opacity-0 hover:opacity-100 transition"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item foto relative overflow-hidden rounded-lg hover-scale cursor-pointer">
+                    <img src="https://picsum.photos/seed/galeri-6/400/300.jpg" alt="Galeri 6" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 hover:bg-opacity-50 transition flex items-center justify-center">
+                        <i class="fas fa-search-plus text-white text-2xl opacity-0 hover:opacity-100 transition"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-10">
+                <a href="#" class="bg-primary-green hover:bg-light-green text-white font-bold py-3 px-8 rounded-full transition">Lihat Semua Galeri</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimoni -->
+    <section id="testimoni" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary-green mb-4 font-serif">Testimoni</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Apa kata alumni dan orang tua tentang SMA Al-Baihaqi Bandung.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="testimonial-card rounded-lg p-6 card-shadow">
+                    <div class="flex items-center mb-4">
+                        <img src="https://picsum.photos/seed/alumni-1/100/100.jpg" alt="Alumni 1" class="w-16 h-16 rounded-full mr-4 object-cover">
+                        <div>
+                            <h3 class="text-lg font-bold text-primary-green">Alya Zahra</h3>
+                            <p class="text-sm text-gray-600">Alumni 2020</p>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                    </div>
+                    <p class="text-gray-700 italic">"SMA Al-Baihaqi mengubah perspektif belajar saya. Fasilitasnya lengkap dan pendidikannya berkualitas. Saya dibekali tidak hanya ilmu pengetahuan tetapi juga karakter yang kuat."</p>
+                </div>
+                
+                <div class="testimonial-card rounded-lg p-6 card-shadow">
+                    <div class="flex items-center mb-4">
+                        <img src="https://picsum.photos/seed/orangtua-1/100/100.jpg" alt="Orang Tua" class="w-16 h-16 rounded-full mr-4 object-cover">
+                        <div>
+                            <h3 class="text-lg font-bold text-primary-green">Budi Santoso</h3>
+                            <p class="text-sm text-gray-600">Orang Tua Alumni 2019</p>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                    </div>
+                    <p class="text-gray-700 italic">"SMA Al-Baihaqi membentuk karakter anak kami dengan prestasi gemilang. Anak saya tidak hanya berhasil masuk PTN favorit tetapi juga menjadi pribadi yang bertanggung jawab dan berakhlak mulia."</p>
+                </div>
+                
+                <div class="testimonial-card rounded-lg p-6 card-shadow">
+                    <div class="flex items-center mb-4">
+                        <img src="https://picsum.photos/seed/alumni-2/100/100.jpg" alt="Alumni 2" class="w-16 h-16 rounded-full mr-4 object-cover">
+                        <div>
+                            <h3 class="text-lg font-bold text-primary-green">Rizki Ahmad</h3>
+                            <p class="text-sm text-gray-600">Alumni 2021</p>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                    </div>
+                    <p class="text-gray-700 italic">"Program Tahfidz di SMA Al-Baihaqi memberikan bekal spiritual yang sangat berharga bagi saya. Ditambah dengan pembinaan akademik yang intensif, saya siap menghadapi tantangan di perguruan tinggi."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pendaftaran -->
+    <section id="pendaftaran" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary-green mb-4 font-serif">Pendaftaran Siswa Baru</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Bergabunglah bersama kami! Daftar sekarang untuk jenjang kelas X 2025 dan wujudkan masa depan cemerlang anak Anda.</p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto bg-white rounded-lg p-8 card-shadow">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h3 class="text-xl font-bold text-primary-green mb-4">Persyaratan Pendaftaran</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-light-green mt-1 mr-2"></i>
+                                <span>Fotokopi akta kelahiran</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-light-green mt-1 mr-2"></i>
+                                <span>Fotokopi Kartu Keluarga</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-light-green mt-1 mr-2"></i>
+                                <span>Surat Keterangan Lulus (dari SMP)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-light-green mt-1 mr-2"></i>
+                                <span>Pas foto 3x4 (2 lembar)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-light-green mt-1 mr-2"></i>
+                                <span>Raport semester 1-5 (dilegalisir)</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-xl font-bold text-primary-green mb-4">Jadwal Pendaftaran</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-start">
+                                <i class="fas fa-calendar-alt text-light-green mt-1 mr-2"></i>
+                                <span>Pembukaan Pendaftaran: 1 Mei 2025</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-calendar-alt text-light-green mt-1 mr-2"></i>
+                                <span>Tes Masuk: 15-16 Juni 2025</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-calendar-alt text-light-green mt-1 mr-2"></i>
+                                <span>Pengumuman Hasil: 25 Juni 2025</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-calendar-alt text-light-green mt-1 mr-2"></i>
+                                <span>Daftar Ulang: 1-10 Juli 2025</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-calendar-alt text-light-green mt-1 mr-2"></i>
+                                <span>Masa Orientasi Siswa: 15-17 Juli 2025</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="text-center">
+                    <a href="#" class="bg-gold hover:bg-yellow-600 text-white font-bold py-3 px-8 rounded-full transition hover-scale inline-block">Daftar Online Sekarang</a>
+                    <p class="text-gray-600 mt-4">Untuk informasi lebih lanjut, hubungi: <a href="tel:+628123456789" class="text-primary-green font-semibold">0812-3456-789</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary-green mb-4 font-serif">Pertanyaan yang Sering Diajukan</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Temukan jawaban untuk pertanyaan umum tentang SMA Al-Baihaqi Bandung.</p>
+            </div>
+            
+            <div class="max-w-3xl mx-auto">
+                <div class="mb-4">
+                    <button class="faq-question w-full text-left bg-light-gold p-4 rounded-lg flex justify-between items-center hover:bg-yellow-100 transition">
+                        <span class="font-semibold text-primary-green">Apa saja program unggulan di SMA Al-Baihaqi?</span>
+                        <i class="fas fa-chevron-down text-primary-green"></i>
+                    </button>
+                    <div class="faq-answer hidden p-4 bg-gray-50 rounded-b-lg">
+                        <p class="text-gray-700">SMA Al-Baihaqi memiliki beberapa program unggulan, antara lain: Program Tahfidz Al-Qur'an dengan target minimal 5 juz saat lulus, kelas bilingual untuk beberapa mata pelajaran, program persiapan masuk PTN favorit dengan pembimbingan intensif, serta pengembangan soft skills melalui berbagai kegiatan ekstrakurikuler.</p>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <button class="faq-question w-full text-left bg-light-gold p-4 rounded-lg flex justify-between items-center hover:bg-yellow-100 transition">
+                        <span class="font-semibold text-primary-green">Bagaimana sistem pembelajaran di SMA Al-Baihaqi?</span>
+                        <i class="fas fa-chevron-down text-primary-green"></i>
+                    </button>
+                    <div class="faq-answer hidden p-4 bg-gray-50 rounded-b-lg">
+                        <p class="text-gray-700">SMA Al-Baihaqi menerapkan Kurikulum Merdeka dengan pendekatan pembelajaran berbasis proyek dan pengembangan karakter. Pembelajaran dirancang untuk mengembangkan potensi akademik, karakter, dan keterampilan siswa secara holistik. Kami juga mengintegrasikan nilai-nilai Islam dalam semua mata pelajaran.</p>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <button class="faq-question w-full text-left bg-light-gold p-4 rounded-lg flex justify-between items-center hover:bg-yellow-100 transition">
+                        <span class="font-semibold text-primary-green">Apakah tersedia beasiswa bagi siswa berprestasi?</span>
+                        <i class="fas fa-chevron-down text-primary-green"></i>
+                    </button>
+                    <div class="faq-answer hidden p-4 bg-gray-50 rounded-b-lg">
+                        <p class="text-gray-700">Ya, SMA Al-Baihaqi menyediakan program beasiswa bagi siswa berprestasi baik di bidang akademik maupun non-akademik. Beasiswa diberikan setelah melalui seleksi yang meliputi tes prestasi, wawancara, dan penilaian dokumen pendukung. Informasi lebih lanjut mengenai beasiswa dapat diperoleh di bagian administrasi sekolah.</p>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <button class="faq-question w-full text-left bg-light-gold p-4 rounded-lg flex justify-between items-center hover:bg-yellow-100 transition">
+                        <span class="font-semibold text-primary-green">Bagaimana cara menghubungi sekolah untuk informasi lebih lanjut?</span>
+                        <i class="fas fa-chevron-down text-primary-green"></i>
+                    </button>
+                    <div class="faq-answer hidden p-4 bg-gray-50 rounded-b-lg">
+                        <p class="text-gray-700">Anda dapat menghubungi SMA Al-Baihaqi melalui telepon di (022) 1234567, email di info@smaalbaihaqi.sch.id, atau datang langsung ke alamat Jl. Pendidikan No. 123, Bandung. Kami juga tersedia di media sosial Instagram @smaalbaihaqibdg dan Facebook SMA Al-Baihaqi Bandung.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="kontak" class="bg-primary-green text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center mr-3">
+                            <span class="text-primary-green font-bold text-xl font-serif">AB</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold font-serif">SMA Al-Baihaqi</h3>
+                            <p class="text-sm">Bandung</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300">Mencetak Generasi Unggul Berakhlak Mulia</p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Tautan Cepat</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#tentang" class="text-gray-300 hover:text-white transition">Tentang Kami</a></li>
+                        <li><a href="#akademik" class="text-gray-300 hover:text-white transition">Program Akademik</a></li>
+                        <li><a href="#pendaftaran" class="text-gray-300 hover:text-white transition">Pendaftaran</a></li>
+                        <li><a href="#berita" class="text-gray-300 hover:text-white transition">Berita & Pengumuman</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Kontak</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-2"></i>
+                            <span>Jl. Pendidikan No. 123, Bandung, Jawa Barat</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-phone mt-1 mr-2"></i>
+                            <span>(022) 1234567</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-envelope mt-1 mr-2"></i>
+                            <span>info@smaalbaihaqi.sch.id</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Media Sosial</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-white bg-opacity-20 rounded-full flex items-center justify-center hover:bg-opacity-30 transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white bg-opacity-20 rounded-full flex items-center justify-center hover:bg-opacity-30 transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white bg-opacity-20 rounded-full flex items-center justify-center hover:bg-opacity-30 transition">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white bg-opacity-20 rounded-full flex items-center justify-center hover:bg-opacity-30 transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                    <div class="mt-6">
+                        <h4 class="text-lg font-bold mb-2">Newsletter</h4>
+                        <p class="text-sm text-gray-300 mb-3">Dapatkan informasi terbaru dari kami</p>
+                        <div class="flex">
+                            <input type="email" placeholder="Email Anda" class="bg-white bg-opacity-20 text-white placeholder-gray-300 px-4 py-2 rounded-l-lg flex-1 focus:outline-none focus:bg-opacity-30">
+                            <button class="bg-gold hover:bg-yellow-600 text-white px-4 py-2 rounded-r-lg transition">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-white border-opacity-20 mt-8 pt-8 text-center text-gray-300">
+                <p>&copy; 2025 SMA Al-Baihaqi Bandung. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/628123456789" target="_blank" class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg z-50 transition">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-6 right-24 bg-primary-green hover:bg-light-green text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg z-50 transition opacity-0 invisible">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Lightbox Modal for Gallery -->
+    <div id="lightbox" class="fixed inset-0 bg-black bg-opacity-90 z-50 flex items-center justify-center hidden">
+        <button id="close-lightbox" class="absolute top-4 right-4 text-white text-3xl hover:text-gray-300">
+            <i class="fas fa-times"></i>
+        </button>
+        <img id="lightbox-img" src="" alt="Gallery Image" class="max-w-full max-h-full">
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth Scrolling for Navigation Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                }
+            });
+        });
+
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', () => {
+                const answer = button.nextElementSibling;
+                const icon = button.querySelector('i');
+                
+                // Toggle current answer
+                answer.classList.toggle('hidden');
+                icon.classList.toggle('fa-chevron-down');
+                icon.classList.toggle('fa-chevron-up');
+                
+                // Close other answers
+                document.querySelectorAll('.faq-answer').forEach(otherAnswer => {
+                    if (otherAnswer !== answer && !otherAnswer.classList.contains('hidden')) {
+                        otherAnswer.classList.add('hidden');
+                        const otherIcon = otherAnswer.previousElementSibling.querySelector('i');
+                        otherIcon.classList.add('fa-chevron-down');
+                        otherIcon.classList.remove('fa-chevron-up');
+                    }
+                });
+            });
+        });
+
+        // Gallery Filter
+        document.querySelectorAll('.gallery-filter-btn').forEach(button => {
+            button.addEventListener('click', () => {
+                // Update active button
+                document.querySelectorAll('.gallery-filter-btn').forEach(btn => {
+                    btn.classList.remove('bg-primary-green', 'text-white');
+                    btn.classList.add('bg-gray-200', 'text-gray-700');
+                });
+                button.classList.remove('bg-gray-200', 'text-gray-700');
+                button.classList.add('bg-primary-green', 'text-white');
+                
+                // Filter gallery items
+                const filter = button.getAttribute('data-filter');
+                document.querySelectorAll('.gallery-item').forEach(item => {
+                    if (filter === 'all' || item.classList.contains(filter)) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Lightbox for Gallery
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        
+        document.querySelectorAll('.gallery-item.foto').forEach(item => {
+            item.addEventListener('click', () => {
+                const imgSrc = item.querySelector('img').src;
+                lightboxImg.src = imgSrc;
+                lightbox.classList.remove('hidden');
+            });
+        });
+        
+        document.getElementById('close-lightbox').addEventListener('click', () => {
+            lightbox.classList.add('hidden');
+        });
+        
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) {
+                lightbox.classList.add('hidden');
+            }
+        });
+
+        // Back to Top Button
+        const backToTopButton = document.getElementById('back-to-top');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.remove('opacity-0', 'invisible');
+                backToTopButton.classList.add('opacity-100', 'visible');
+            } else {
+                backToTopButton.classList.remove('opacity-100', 'visible');
+                backToTopButton.classList.add('opacity-0', 'invisible');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Calendar Filter
+        document.querySelectorAll('.filter-btn').forEach(button => {
+            button.addEventListener('click', () => {
+                // Update active button
+                document.querySelectorAll('.filter-btn').forEach(btn => {
+                    btn.classList.remove('bg-primary-green', 'text-white');
+                    btn.classList.add('bg-gray-200', 'text-gray-700');
+                });
+                button.classList.remove('bg-gray-200', 'text-gray-700');
+                button.classList.add('bg-primary-green', 'text-white');
+                
+                // Filter calendar items (this would need actual implementation based on your calendar data)
+                const filter = button.getAttribute('data-filter');
+                console.log('Filtering calendar by:', filter);
+            });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all sections
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
